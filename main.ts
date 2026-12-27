@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// The submitted sentence, kept verbatim.
+// The submitted sentence, kept exactly as written.
 const line = "Meet Gary: not magical, not fast, but he owns a reflective vest, a thermos, and has never once called in sick during a blizzard.";
 
 // Re-check the kit gate at runtime so a bad edit fails here, not later.
